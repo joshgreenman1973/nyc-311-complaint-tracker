@@ -1,441 +1,424 @@
-# Neighborhood leads — week of 2026-11-21
+# Neighborhood leads — week of 2026-11-28
 
-Generated 2026-11-24T01:13:58Z. 100 leads from 3363 candidate places, 105 district anomalies and 20 new complaint descriptors. Coverage check: ok.
+Generated 2026-12-01T04:16:16Z. 100 leads from 3243 candidate places, 98 district anomalies and 20 new complaint descriptors. Coverage check: unavailable.
 
 Rank = signal x (1 - 0.75 x coverage). A strong signal nobody has written about outranks a stronger one already in the papers.
 
-## 1. HPD ordered all six units at 1254 Manor Avenue in the Bronx vacated for habitability on Nov 13, 2026, after 26 class C violations were issued between Oct 23 and Nov 21.
-*place · Bronx · Parkchester / Soundview · rank 1.0 (signal 1.0) · coverage: none found*
-
-A full-building vacate means six households were displaced this month, and 311 calls between Nov 8 and Nov 21 ran 6.8 times the building's pace over the prior 12 weeks, though they spanned only two complaint types over six days. First call is the owner listed in HPD registration, then DOB inspection records for the three complaints filed between Oct 23 and Nov 21, including one class 1 (immediately hazardous) complaint. (confidence: high)
-
-- 311 calls 6.8x the building's pace over the prior 12 weeks
-- 17 311 calls Nov 8–21, 2026 (2 types over 6 days)
-- 33 HPD violations issued Oct 23–Nov 21, 2026 (26 class C)
-- 17 HPD complaints Nov 8–21, 2026
-- 3 DOB complaints Oct 23–Nov 21, 2026 (1X)
-- 3 OATH/ECB violations Oct 23–Nov 21, 2026
-- vacate order 2026-11-13 (Habitability, Entire Building, 6 units)
-
-## 2. 311 logged 3,690 truck route violation reports citywide between Sep 27 and Nov 21, 2026, and 3,474 of them came from the Lower East Side and Chinatown.
+## 1. Lower East Side / Chinatown accounted for 3,404 of 3,625 "Truck Route Violation" 311 reports logged citywide between Oct 4 and Nov 28, 2026, about 9.2 times the volume-adjusted 392.8 for the same weeks of the prior two years.
 *novelty · Manhattan · Lower East Side / Chinatown · rank 1.0 (signal 1.0) · coverage: none found*
 
-The citywide total is about 10.6 times the volume-adjusted level for the same weeks of the prior two years. Because 94 percent of reports are in one district, this could be one or a few persistent complainants or a change in how calls are categorized, so the first call is the Manhattan Community Board 3 district manager, followed by a check of whether the reports cluster at a single address or intersection. (confidence: low)
+Nearly all the reports come from one Manhattan district, which points to either a real local truck problem or a few persistent complainants. A new or reclassified 311 category is also possible, so treat it as a likely data artifact until checked. First calls are the Manhattan Community Board 3 district manager and the local council office, to learn whether residents have organized around trucks on specific streets. (confidence: medium)
 
-- 3690 reports Sep 27–Nov 21, 2026 vs 346.7 in the same weeks of the prior two years (volume-adjusted) — 10.6x
-- top districts: Lower East Side / Chinatown (3474), Bayside / Douglaston / Little Neck (46), Greenpoint / Williamsburg (32), Tottenville / Great Kills (24)
+- 3625 reports Oct 4–Nov 28, 2026 vs 392.8 in the same weeks of the prior two years (volume-adjusted) — 9.2x
+- top districts: Lower East Side / Chinatown (3404), Bayside / Douglaston / Little Neck (46), Greenpoint / Williamsburg (34), Tottenville / Great Kills (26)
 
-## 3. 20 Richman Plaza in the Bronx drew 95 311 calls between Nov 8 and Nov 21, 2026, and had nine residential marshal evictions between Sep 23 and Nov 21.
-*place · Bronx · Fordham / University Heights · rank 0.973 (signal 0.973) · coverage: none found*
+## 2. 140 Benchley Place in Throgs Neck / Co-op City received a partial fire-damage vacate order on Nov 19, 2026, and had 21 residential marshal evictions between Sep 30 and Nov 28.
+*place · Bronx · Throgs Neck / Co-op City · rank 0.954 (signal 0.954) · coverage: none found*
 
-Complaints covered 16 types over 13 days, HPD issued 52 violations (15 class C) between Oct 23 and Nov 21, a partial fire vacate has been in place since Sep 23, and a DOB boiler complaint arrives as heat season starts. First call is the owner via HPD registration, then the Bronx Community Board 5 district manager about the eviction count. (confidence: medium)
+The building drew 51 311 calls of 23 types between Nov 15 and Nov 28. HPD issued 29 violations between Oct 30 and Nov 28, 19 of them class C, and there was a DOB complaint about a defective boiler as heating season begins. Pull the owner from HPD registration and ask about the fire, the boiler and the pace of evictions, then check whether the eviction count reflects one large complex. (confidence: high)
 
-- 95 311 calls Nov 8–21, 2026 (16 types over 13 days)
-- 52 HPD violations issued Oct 23–Nov 21, 2026 (15 class C)
-- 80 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (Boiler – defective/inoperative/no permit)
-- 1 OATH/ECB violations Oct 23–Nov 21, 2026
-- vacate order 2026-09-23 (Fire Damage, Partial, 1 units)
-- 9 marshal evictions Sep 23–Nov 21, 2026 (9 residential)
-
-## 4. Marshals carried out 21 residential evictions at 140 Benchley Place in Co-op City between Sep 23 and Nov 21, 2026, and HPD issued 21 class C violations there between Oct 23 and Nov 21.
-*place · Bronx · Throgs Neck / Co-op City · rank 0.973 (signal 0.973) · coverage: none found*
-
-A partial fire vacate was issued on Nov 19, and 57 311 calls across 24 complaint types came in between Nov 8 and Nov 21, along with a DOB boiler complaint. The eviction count may reflect the scale of a large complex rather than one landlord's practice, so the first call is the building's management via HPD registration, then the Bronx Community Board 10 district manager. (confidence: medium)
-
-- 57 311 calls Nov 8–21, 2026 (24 types over 13 days)
-- 36 HPD violations issued Oct 23–Nov 21, 2026 (21 class C)
-- 10 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (Boiler – defective/inoperative/no permit)
-- 1 OATH/ECB violations Oct 23–Nov 21, 2026
+- 51 311 calls Nov 15–28, 2026 (23 types over 12 days)
+- 29 HPD violations issued Oct 30–Nov 28, 2026 (19 class C)
+- 8 HPD complaints Nov 15–28, 2026
+- 1 DOB complaints Oct 30–Nov 28, 2026 (Boiler – defective/inoperative/no permit)
+- 1 OATH/ECB violations Oct 30–Nov 28, 2026
 - vacate order 2026-11-19 (Fire Damage, Partial, 1 units)
-- 21 marshal evictions Sep 23–Nov 21, 2026 (21 residential)
+- 21 marshal evictions Sep 30–Nov 28, 2026 (21 residential)
 
-## 5. 16 Metropolitan Oval in Parkchester drew 361 311 calls between Nov 8 and Nov 21, 2026, 3.1 times its pace over the prior 12 weeks, and HPD issued 93 class C violations there between Oct 23 and Nov 21.
-*place · Bronx · Parkchester / Soundview · rank 0.942 (signal 0.942) · coverage: none found*
+## 3. 2497 Grand Avenue in Kingsbridge / Bedford Park received an illegal-occupancy partial vacate order on Nov 6, 2026, and drew 80 HPD violations between Oct 30 and Nov 28, 46 of them class C.
+*place · Bronx · Kingsbridge / Bedford Park · rank 0.942 (signal 0.942) · coverage: none found*
 
-This is one of four Parkchester addresses in this batch with similar patterns, which suggests a complex-wide problem such as heat or hot water rather than a single building. The address may also cover many units in a large complex. First call is Parkchester ownership and management via HPD registration, then the Bronx Community Board 9 district manager. (confidence: high)
-
-- 311 calls 3.1x the building's pace over the prior 12 weeks
-- 361 311 calls Nov 8–21, 2026 (22 types over 14 days)
-- 223 HPD violations issued Oct 23–Nov 21, 2026 (93 class C)
-- 315 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (6S)
-- 3 OATH/ECB violations Oct 23–Nov 21, 2026
-- 13 marshal evictions Sep 23–Nov 21, 2026 (13 residential)
-
-## 6. 1409 Wood Road in Parkchester drew 109 311 calls between Nov 8 and Nov 21, 2026, and had six DOB complaints about building shaking or structural stability between Oct 23 and Nov 21.
-*place · Bronx · Parkchester / Soundview · rank 0.927 (signal 0.927) · coverage: none found*
-
-The structural complaints set this address apart from its Parkchester neighbors. It also had 40 class C violations issued between Oct 23 and Nov 21 and eight residential evictions between Sep 23 and Nov 21. First check is DOB inspection records for the structural complaints, then the owner via HPD registration. (confidence: medium)
-
-- 109 311 calls Nov 8–21, 2026 (14 types over 13 days)
-- 84 HPD violations issued Oct 23–Nov 21, 2026 (40 class C)
-- 49 HPD complaints Nov 8–21, 2026
-- 6 DOB complaints Oct 23–Nov 21, 2026 (Building shaking/vibrating/structural stability affected)
-- 1 OATH/ECB violations Oct 23–Nov 21, 2026
-- 8 marshal evictions Sep 23–Nov 21, 2026 (8 residential)
-
-## 7. 1439 East Avenue in Parkchester drew 356 311 calls between Nov 8 and Nov 21, 2026, 3.7 times its pace over the prior 12 weeks, and HPD issued 86 class C violations there between Oct 23 and Nov 21.
-*place · Bronx · Parkchester / Soundview · rank 0.908 (signal 0.908) · coverage: none found*
-
-This address matches the pattern at three other Parkchester addresses this cycle and should be reported alongside them as a possible complex-wide failure. First call is Parkchester management via HPD registration, then the council member's office. (confidence: high)
-
-- 311 calls 3.7x the building's pace over the prior 12 weeks
-- 356 311 calls Nov 8–21, 2026 (17 types over 14 days)
-- 183 HPD violations issued Oct 23–Nov 21, 2026 (86 class C)
-- 284 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (6S)
-- 3 OATH/ECB violations Oct 23–Nov 21, 2026
-- 2 marshal evictions Sep 23–Nov 21, 2026 (2 residential)
-
-## 8. 3505 Foster Avenue in East Flatbush drew 89 311 calls between Nov 8 and Nov 21, 2026, 3.3 times its pace over the prior 12 weeks, and HPD issued 28 class C violations there between Oct 23 and Nov 21.
-*place · Brooklyn · East Flatbush · rank 0.885 (signal 0.885) · coverage: none found*
-
-HPD logged 87 complaints between Nov 8 and Nov 21, and DOB received two unsafe material storage complaints between Oct 23 and Nov 21, which could point to work under way in the building. First call is the owner via HPD registration, then DOB records for any active permits. (confidence: medium)
-
-- 311 calls 3.3x the building's pace over the prior 12 weeks
-- 89 311 calls Nov 8–21, 2026 (12 types over 13 days)
-- 69 HPD violations issued Oct 23–Nov 21, 2026 (28 class C)
-- 87 HPD complaints Nov 8–21, 2026
-- 2 DOB complaints Oct 23–Nov 21, 2026 (Material storage – unsafe)
-- 2 marshal evictions Sep 23–Nov 21, 2026 (2 residential)
-
-## 9. 311 calls at 3322 Decatur Avenue in Bedford Park ran 6.1 times the building's prior pace, with 78 calls between Nov 8 and Nov 21, 2026.
-*place · Bronx · Kingsbridge / Bedford Park · rank 0.881 (signal 0.881) · coverage: none found*
-
-HPD complaints reached 69 in the same period, but only eight class C violations were issued between Oct 23 and Nov 21. That gap could mean inspections have not caught up or that a few tenants are calling repeatedly. First call is the owner via HPD registration, then DOB records for three complaints filed between Oct 23 and Nov 21. (confidence: medium)
-
-- 311 calls 6.1x the building's pace over the prior 12 weeks
-- 78 311 calls Nov 8–21, 2026 (13 types over 11 days)
-- 19 HPD violations issued Oct 23–Nov 21, 2026 (8 class C)
-- 69 HPD complaints Nov 8–21, 2026
-- 3 DOB complaints Oct 23–Nov 21, 2026 (6M)
-- 1 marshal evictions Sep 23–Nov 21, 2026 (1 residential)
-
-## 10. 1579 Metropolitan Avenue in Parkchester drew 438 311 calls between Nov 8 and Nov 21, 2026, and HPD issued 154 class C violations there between Oct 23 and Nov 21, the most in this batch.
-*place · Bronx · Parkchester / Soundview · rank 0.873 (signal 0.873) · coverage: none found*
-
-Calls ran 4.0 times the prior 12-week pace, and there were 12 residential evictions between Sep 23 and Nov 21. Together with three nearby Parkchester addresses, this points to a possible complex-wide failure. First call is Parkchester management via HPD registration, then the Bronx Community Board 9 district manager. (confidence: high)
-
-- 311 calls 4.0x the building's pace over the prior 12 weeks
-- 438 311 calls Nov 8–21, 2026 (18 types over 14 days)
-- 256 HPD violations issued Oct 23–Nov 21, 2026 (154 class C)
-- 369 HPD complaints Nov 8–21, 2026
-- 2 OATH/ECB violations Oct 23–Nov 21, 2026
-- 12 marshal evictions Sep 23–Nov 21, 2026 (12 residential)
-
-## 11. HPD issued 63 class C violations at 2497 Grand Avenue in Kingsbridge between Oct 23 and Nov 21, 2026, and issued a partial vacate order for illegal occupancy on Nov 6.
-*place · Bronx · Kingsbridge / Bedford Park · rank 0.873 (signal 0.873) · coverage: none found*
-
-There were 30 311 calls between Nov 8 and Nov 21, 3.4 times the building's prior pace, along with a DOB boiler complaint. The illegal occupancy order suggests a subdivided unit. First call is the owner via HPD registration, then DOB inspection records. (confidence: medium)
-
-- 311 calls 3.4x the building's pace over the prior 12 weeks
-- 30 311 calls Nov 8–21, 2026 (6 types over 12 days)
-- 98 HPD violations issued Oct 23–Nov 21, 2026 (63 class C)
-- 29 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (Boiler – defective/inoperative/no permit)
-- vacate order 2026-11-06 (Illegal Occupancy, Partial, 1 units)
-
-## 12. A partial fire vacate order was issued at 1475 Wythe Place in Highbridge on Nov 16, 2026, and the building drew 28 311 calls between Nov 8 and Nov 21.
-*place · Bronx · Highbridge / Concourse · rank 0.873 (signal 0.873) · coverage: none found*
-
-Calls ran 4.9 times the prior pace and HPD issued 17 class C violations between Oct 23 and Nov 21, although the call count is modest and may reflect a single fire's aftermath. First call is the owner via HPD registration, then FDNY or the Red Cross about the displaced unit. (confidence: low)
-
-- 311 calls 4.9x the building's pace over the prior 12 weeks
-- 28 311 calls Nov 8–21, 2026 (11 types over 11 days)
-- 40 HPD violations issued Oct 23–Nov 21, 2026 (17 class C)
-- 21 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (6S)
-- vacate order 2026-11-16 (Fire Damage, Partial, 1 units)
-
-## 13. HPD vacated two illegally occupied units at 330 East 100 Street in East Harlem on Nov 16, 2026, and the building received 10 OATH/ECB violations between Oct 23 and Nov 21.
-*place · Manhattan · East Harlem · rank 0.869 (signal 0.869) · coverage: none found*
-
-DOB logged four illegal conversion complaints between Oct 23 and Nov 21. 311 activity was light, with eight calls between Nov 8 and Nov 21. First check is DOB inspection records and the OATH hearing dockets, then the owner via HPD registration. (confidence: medium)
-
-- 8 311 calls Nov 8–21, 2026 (7 types over 5 days)
-- 21 HPD violations issued Oct 23–Nov 21, 2026 (6 class C)
-- 7 HPD complaints Nov 8–21, 2026
-- 4 DOB complaints Oct 23–Nov 21, 2026 (Illegal conversion)
-- 10 OATH/ECB violations Oct 23–Nov 21, 2026
-- vacate order 2026-11-16 (Illegal Occupancy, Partial, 2 units)
-- 1 marshal evictions Sep 23–Nov 21, 2026 (1 residential)
-
-## 14. HPD issued 19 class C violations at 109-15 Merrick Boulevard in Jamaica between Oct 23 and Nov 21, 2026, and there were four residential evictions between Sep 23 and Nov 21.
-*place · Queens · Jamaica / Hollis / St. Albans · rank 0.862 (signal 0.862) · coverage: none found*
-
-Two DOB boiler complaints arrived as heat season began, alongside 24 311 calls between Nov 8 and Nov 21. The numbers are modest and could reflect a small building's routine turnover. First call is the owner via HPD registration. (confidence: low)
-
-- 24 311 calls Nov 8–21, 2026 (10 types over 7 days)
-- 39 HPD violations issued Oct 23–Nov 21, 2026 (19 class C)
-- 21 HPD complaints Nov 8–21, 2026
-- 2 DOB complaints Oct 23–Nov 21, 2026 (Boiler – defective/inoperative/no permit)
-- 4 marshal evictions Sep 23–Nov 21, 2026 (4 residential)
-
-## 15. 705 Gerard Avenue in the Bronx logged 224 HPD complaints between Nov 8 and Nov 21, 2026, and had 168 HPD violations issued between Oct 23 and Nov 21.
-*place · Bronx · Highbridge / Concourse · rank 0.862 (signal 0.862) · coverage: none found*
-
-There were only 20 311 calls in the same period, so the gap with HPD complaints may be a data artifact or the result of a sweep inspection. Eight DOB illegal conversion complaints between Oct 23 and Nov 21 need checking. First check is DOB inspection records, then the owner via HPD registration. (confidence: medium)
-
-- 20 311 calls Nov 8–21, 2026 (12 types over 5 days)
-- 168 HPD violations issued Oct 23–Nov 21, 2026 (35 class C)
-- 224 HPD complaints Nov 8–21, 2026
-- 8 DOB complaints Oct 23–Nov 21, 2026 (Illegal conversion)
-- 1 OATH/ECB violations Oct 23–Nov 21, 2026
-- 1 marshal evictions Sep 23–Nov 21, 2026 (1 residential)
-
-## 16. 311 calls at 2064 Nostrand Avenue in Midwood ran 4.7 times the building's prior pace, with 22 calls between Nov 8 and Nov 21, 2026.
-*place · Brooklyn · Midwood / Ocean Parkway · rank 0.858 (signal 0.858) · coverage: none found*
-
-HPD issued 10 class C violations between Oct 23 and Nov 21, and there were three evictions between Sep 23 and Nov 21. The small counts could reflect one persistent complainant. First call is the owner via HPD registration. (confidence: low)
-
-- 311 calls 4.7x the building's pace over the prior 12 weeks
-- 22 311 calls Nov 8–21, 2026 (8 types over 8 days)
-- 17 HPD violations issued Oct 23–Nov 21, 2026 (10 class C)
-- 16 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (6S)
-- 3 marshal evictions Sep 23–Nov 21, 2026 (3 residential)
-
-## 17. 185 Park Hill Avenue in Stapleton has had a partial fire vacate covering four units since Oct 16, 2026, and drew 26 311 calls between Nov 8 and Nov 21.
-*place · Staten Island · St. George / Stapleton · rank 0.85 (signal 0.85) · coverage: none found*
-
-Calls covered only three complaint types and ran 3.7 times the prior pace, which may reflect fire aftermath or a few repeat callers. HPD issued 45 violations, 10 of them class C, between Oct 23 and Nov 21. First call is the owner via HPD registration to ask about repair timelines for the displaced households. (confidence: low)
-
-- 311 calls 3.7x the building's pace over the prior 12 weeks
-- 26 311 calls Nov 8–21, 2026 (3 types over 11 days)
-- 45 HPD violations issued Oct 23–Nov 21, 2026 (10 class C)
-- 20 HPD complaints Nov 8–21, 2026
-- 1 OATH/ECB violations Oct 23–Nov 21, 2026
-- vacate order 2026-10-16 (Fire Damage, Partial, 4 units)
-
-## 18. HPD issued 21 class C violations at 1500 Grand Concourse between Oct 23 and Nov 21, 2026, and DOB logged two sidewalk shed complaints in the same period.
-*place · Bronx · Highbridge / Concourse · rank 0.842 (signal 0.842) · coverage: none found*
-
-There were 31 311 calls between Nov 8 and Nov 21, with no comparison to a prior baseline available. The shed complaints could signal facade work. First check is DOB records for the shed permit, then the owner via HPD registration. (confidence: low)
-
-- 31 311 calls Nov 8–21, 2026 (7 types over 9 days)
-- 43 HPD violations issued Oct 23–Nov 21, 2026 (21 class C)
-- 27 HPD complaints Nov 8–21, 2026
-- 2 DOB complaints Oct 23–Nov 21, 2026 (Sidewalk shed/supported scaffold/inadequate defective/none)
-- 2 OATH/ECB violations Oct 23–Nov 21, 2026
-- 1 marshal evictions Sep 23–Nov 21, 2026 (1 residential)
-
-## 19. 358 West 51 Street in Hell's Kitchen drew 34 311 calls between Nov 8 and Nov 21, 2026, 3.6 times its prior pace, and DOB logged three boiler complaints between Oct 23 and Nov 21.
-*place · Manhattan · Chelsea / Hell's Kitchen · rank 0.831 (signal 0.831) · coverage: none found*
-
-The calls covered only five complaint types, which points to a possible heat outage but could also be a few tenants calling repeatedly. First call is the owner via HPD registration, then DOB boiler inspection records. (confidence: low)
-
-- 311 calls 3.6x the building's pace over the prior 12 weeks
-- 34 311 calls Nov 8–21, 2026 (5 types over 9 days)
-- 10 HPD violations issued Oct 23–Nov 21, 2026 (7 class C)
-- 31 HPD complaints Nov 8–21, 2026
-- 3 DOB complaints Oct 23–Nov 21, 2026 (Boiler – defective/inoperative/no permit)
-- 1 marshal evictions Sep 23–Nov 21, 2026 (1 residential)
-
-## 20. HPD issued 104 class C violations at 2265 Olinville Avenue in the Bronx between Oct 23 and Nov 21, 2026, and the building drew 142 311 calls between Nov 8 and Nov 21.
-*place · Bronx · Morris Park / Pelham Parkway · rank 0.827 (signal 0.827) · coverage: none found*
-
-Calls ran 3.4 times the prior pace, and DOB logged nine complaints and the building received five OATH/ECB violations between Oct 23 and Nov 21, which suggests both housing and building-code problems. First call is the owner via HPD registration, then DOB inspection records and the Bronx Community Board 11 district manager. (confidence: high)
-
-- 311 calls 3.4x the building's pace over the prior 12 weeks
-- 142 311 calls Nov 8–21, 2026 (13 types over 11 days)
-- 226 HPD violations issued Oct 23–Nov 21, 2026 (104 class C)
-- 137 HPD complaints Nov 8–21, 2026
-- 9 DOB complaints Oct 23–Nov 21, 2026 (7J)
-- 5 OATH/ECB violations Oct 23–Nov 21, 2026
-
-## 21. 700 Esplanade Gdns Plaza: 53 311 calls in two weeks; 17 class C violations; 4 evictions
-*place · Manhattan · Central Harlem · rank 0.827 (signal 0.827) · coverage: none found*
-
-- 311 calls 3.3x the building's pace over the prior 12 weeks
-- 53 311 calls Nov 8–21, 2026 (12 types over 11 days)
-- 35 HPD violations issued Oct 23–Nov 21, 2026 (17 class C)
-- 49 HPD complaints Nov 8–21, 2026
-- 4 marshal evictions Sep 23–Nov 21, 2026 (4 residential)
-
-## 22. 1240 Morrison Avenue: 20 311 calls in two weeks; 9 class C violations; 3 DOB complaints
-*place · Bronx · Parkchester / Soundview · rank 0.819 (signal 0.819) · coverage: none found*
-
-- 20 311 calls Nov 8–21, 2026 (8 types over 7 days)
-- 15 HPD violations issued Oct 23–Nov 21, 2026 (9 class C)
-- 14 HPD complaints Nov 8–21, 2026
-- 3 DOB complaints Oct 23–Nov 21, 2026 (Boiler – defective/inoperative/no permit)
-- 1 marshal evictions Sep 23–Nov 21, 2026 (1 residential)
-
-## 23. 146 Beach 59 Street: 39 311 calls in two weeks; 33 class C violations; 5 evictions
-*place · Queens · Far Rockaway / Rockaways · rank 0.815 (signal 0.815) · coverage: none found*
-
-- 39 311 calls Nov 8–21, 2026 (11 types over 12 days)
-- 104 HPD violations issued Oct 23–Nov 21, 2026 (33 class C)
-- 21 HPD complaints Nov 8–21, 2026
-- 2 OATH/ECB violations Oct 23–Nov 21, 2026
-- 5 marshal evictions Sep 23–Nov 21, 2026 (5 residential)
-
-## 24. 920 Thieriot Avenue: 39 311 calls in two weeks; 7 class C violations; 2 evictions
-*place · Bronx · Parkchester / Soundview · rank 0.812 (signal 0.812) · coverage: none found*
+Between Nov 15 and Nov 28 the building logged 33 311 calls, three times its pace over the prior 12 weeks, plus 31 HPD complaints. Two DOB complaints between Oct 30 and Nov 28 concerned structural stability. Start with the owner listed in HPD registration and the DOB inspection records on the structural complaints. (confidence: high)
 
 - 311 calls 3.0x the building's pace over the prior 12 weeks
-- 39 311 calls Nov 8–21, 2026 (12 types over 10 days)
-- 20 HPD violations issued Oct 23–Nov 21, 2026 (7 class C)
-- 35 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (Boiler – defective/inoperative/no permit)
-- 2 marshal evictions Sep 23–Nov 21, 2026 (2 residential)
+- 33 311 calls Nov 15–28, 2026 (11 types over 9 days)
+- 80 HPD violations issued Oct 30–Nov 28, 2026 (46 class C)
+- 31 HPD complaints Nov 15–28, 2026
+- 2 DOB complaints Oct 30–Nov 28, 2026 (Building shaking/vibrating/structural stability affected)
+- 1 OATH/ECB violations Oct 30–Nov 28, 2026
+- vacate order 2026-11-06 (Illegal Occupancy, Partial, 1 units)
 
-## 25. 150 West 140 Street: 16 311 calls in two weeks; 4 class C violations; 8 DOB complaints
-*place · Manhattan · Central Harlem · rank 0.812 (signal 0.812) · coverage: none found*
+## 4. HPD issued 188 violations at 705 Gerard Avenue in Highbridge / Concourse between Oct 30 and Nov 28, 2026, including 38 class C, alongside eight DOB complaints about structural stability.
+*place · Bronx · Highbridge / Concourse · rank 0.885 (signal 0.885) · coverage: none found*
 
-- 16 311 calls Nov 8–21, 2026 (6 types over 7 days)
-- 21 HPD violations issued Oct 23–Nov 21, 2026 (4 class C)
-- 13 HPD complaints Nov 8–21, 2026
-- 8 DOB complaints Oct 23–Nov 21, 2026 (Work contrary to stop work order)
-- 4 OATH/ECB violations Oct 23–Nov 21, 2026
-- 1 marshal evictions Sep 23–Nov 21, 2026 (1 residential)
+The repeated structural complaints merit a look at DOB inspection records this week. A violation count this large may reflect a single comprehensive HPD inspection rather than conditions that worsened suddenly, so ask HPD how the violations were written, then reach the owner through HPD registration. (confidence: medium)
 
-## 26. 1402 Clay Avenue: 23 311 calls in two weeks; 35 class C violations
-*place · Bronx · Highbridge / Concourse · rank 0.808 (signal 0.808) · coverage: none found*
+- 23 311 calls Nov 15–28, 2026 (11 types over 6 days)
+- 188 HPD violations issued Oct 30–Nov 28, 2026 (38 class C)
+- 18 HPD complaints Nov 15–28, 2026
+- 8 DOB complaints Oct 30–Nov 28, 2026 (Building shaking/vibrating/structural stability affected)
+- 2 OATH/ECB violations Oct 30–Nov 28, 2026
+- 1 marshal evictions Sep 30–Nov 28, 2026 (1 residential)
+
+## 5. 3322 Decatur Avenue in Kingsbridge / Bedford Park logged 57 311 calls and 50 HPD complaints between Nov 15 and Nov 28, 2026, three times the building's pace over the prior 12 weeks.
+*place · Bronx · Kingsbridge / Bedford Park · rank 0.877 (signal 0.877) · coverage: none found*
+
+HPD issued 26 violations between Oct 30 and Nov 28, nine of them class C, and DOB received two complaints about cranes and derricks, which could indicate work at or near the site. The calls could come from a few tenants during a heat outage, so first check the complaint types and call the owner listed in HPD registration. (confidence: medium)
+
+- 311 calls 3.0x the building's pace over the prior 12 weeks
+- 57 311 calls Nov 15–28, 2026 (10 types over 12 days)
+- 26 HPD violations issued Oct 30–Nov 28, 2026 (9 class C)
+- 50 HPD complaints Nov 15–28, 2026
+- 2 DOB complaints Oct 30–Nov 28, 2026 (Cranes and derricks)
+- 1 OATH/ECB violations Oct 30–Nov 28, 2026
+- 1 marshal evictions Sep 30–Nov 28, 2026 (1 residential)
+
+## 6. 2064 Nostrand Avenue in Midwood / Ocean Parkway drew 19 311 calls between Nov 15 and Nov 28, 2026, 3.8 times its prior 12-week pace, and had three residential marshal evictions between Sep 30 and Nov 28.
+*place · Brooklyn · Midwood / Ocean Parkway · rank 0.862 (signal 0.862) · coverage: none found*
+
+Half of the 30 HPD violations issued between Oct 30 and Nov 28 were class C. The absolute numbers are small and the calls fell on six days, so this may be one complainant. A call to the owner listed in HPD registration and to the Brooklyn Community Board 14 district manager would show whether there is more. (confidence: low)
+
+- 311 calls 3.8x the building's pace over the prior 12 weeks
+- 19 311 calls Nov 15–28, 2026 (9 types over 6 days)
+- 30 HPD violations issued Oct 30–Nov 28, 2026 (15 class C)
+- 14 HPD complaints Nov 15–28, 2026
+- 1 DOB complaints Oct 30–Nov 28, 2026 (6S)
+- 3 marshal evictions Sep 30–Nov 28, 2026 (3 residential)
+
+## 7. 2818 Bronx Park East in Morris Park / Pelham Parkway logged 47 311 calls and 37 HPD complaints between Nov 15 and Nov 28, 2026, and HPD issued 52 violations between Oct 30 and Nov 28, 15 of them class C.
+*place · Bronx · Morris Park / Pelham Parkway · rank 0.827 (signal 0.827) · coverage: none found*
+
+A DOB complaint about structural stability and two residential evictions between Sep 30 and Nov 28 add to the picture. No baseline comparison is given, so it is unclear whether this is new. Check HPD registration for the owner and the DOB record on the structural complaint. (confidence: medium)
+
+- 47 311 calls Nov 15–28, 2026 (11 types over 12 days)
+- 52 HPD violations issued Oct 30–Nov 28, 2026 (15 class C)
+- 37 HPD complaints Nov 15–28, 2026
+- 1 DOB complaints Oct 30–Nov 28, 2026 (Building shaking/vibrating/structural stability affected)
+- 2 OATH/ECB violations Oct 30–Nov 28, 2026
+- 2 marshal evictions Sep 30–Nov 28, 2026 (2 residential)
+
+## 8. 3505 Foster Avenue in East Flatbush drew 44 311 calls and 38 HPD complaints between Nov 15 and Nov 28, 2026, while HPD issued 59 violations between Oct 30 and Nov 28, 19 of them class C.
+*place · Brooklyn · East Flatbush · rank 0.827 (signal 0.827) · coverage: none found*
+
+There was also a DOB complaint about unsafe material storage and two residential evictions between Sep 30 and Nov 28. Without a baseline this may be a chronically troubled building rather than a new problem. The first call is the owner via HPD registration. (confidence: medium)
+
+- 44 311 calls Nov 15–28, 2026 (10 types over 9 days)
+- 59 HPD violations issued Oct 30–Nov 28, 2026 (19 class C)
+- 38 HPD complaints Nov 15–28, 2026
+- 1 DOB complaints Oct 30–Nov 28, 2026 (Material storage – unsafe)
+- 2 OATH/ECB violations Oct 30–Nov 28, 2026
+- 2 marshal evictions Sep 30–Nov 28, 2026 (2 residential)
+
+## 9. 514 Hudson Street in Greenwich Village / SoHo logged 43 311 calls between Nov 15 and Nov 28, 2026, 13.4 times its prior 12-week pace, and drew nine DOB complaints about structural stability between Oct 30 and Nov 28.
+*place · Manhattan · Greenwich Village / SoHo · rank 0.827 (signal 0.827) · coverage: none found*
+
+Over the same period there were 40 HPD complaints, 24 HPD violations (11 class C) and eight OATH/ECB violations, which points to an active construction or structural issue. Pull DOB inspection records and permits this week and reach the owner through HPD registration. (confidence: high)
+
+- 311 calls 13.4x the building's pace over the prior 12 weeks
+- 43 311 calls Nov 15–28, 2026 (11 types over 12 days)
+- 24 HPD violations issued Oct 30–Nov 28, 2026 (11 class C)
+- 40 HPD complaints Nov 15–28, 2026
+- 9 DOB complaints Oct 30–Nov 28, 2026 (Building shaking/vibrating/structural stability affected)
+- 8 OATH/ECB violations Oct 30–Nov 28, 2026
+
+## 10. 330 East 100 Street in East Harlem received an illegal-occupancy partial vacate order covering two units on Nov 16, 2026, after five DOB complaints about illegal conversion between Oct 30 and Nov 28.
+*place · Manhattan · East Harlem · rank 0.819 (signal 0.819) · coverage: none found*
+
+Ten OATH/ECB violations between Oct 30 and Nov 28 suggest active enforcement. The 311 volume is small, with eight calls over three days between Nov 15 and Nov 28. Check DOB inspection records on the conversion and ask the owner listed in HPD registration where the displaced occupants went. (confidence: medium)
+
+- 8 311 calls Nov 15–28, 2026 (5 types over 3 days)
+- 12 HPD violations issued Oct 30–Nov 28, 2026 (4 class C)
+- 8 HPD complaints Nov 15–28, 2026
+- 5 DOB complaints Oct 30–Nov 28, 2026 (Illegal conversion)
+- 10 OATH/ECB violations Oct 30–Nov 28, 2026
+- vacate order 2026-11-16 (Illegal Occupancy, Partial, 2 units)
+- 1 marshal evictions Sep 30–Nov 28, 2026 (1 residential)
+
+## 11. 1579 Metropolitan Avenue in Parkchester / Soundview drew 256 311 calls and 194 HPD complaints between Nov 15 and Nov 28, 2026, and HPD issued 298 violations between Oct 30 and Nov 28, 184 of them class C.
+*place · Bronx · Parkchester / Soundview · rank 0.815 (signal 0.815) · coverage: none found*
+
+Calls came in on every day of the period, and there were 11 residential marshal evictions between Sep 30 and Nov 28. Because this lot is likely part of a large Parkchester condominium, the totals may cover many units, but the class C share is high. Reach the managing agent through HPD registration and the Bronx Community Board 9 district manager, and consider it together with nearby 1590 Metropolitan Avenue and 1510 Archer Road. (confidence: high)
+
+- 256 311 calls Nov 15–28, 2026 (18 types over 14 days)
+- 298 HPD violations issued Oct 30–Nov 28, 2026 (184 class C)
+- 194 HPD complaints Nov 15–28, 2026
+- 2 OATH/ECB violations Oct 30–Nov 28, 2026
+- 11 marshal evictions Sep 30–Nov 28, 2026 (11 residential)
+
+## 12. 1590 Metropolitan Avenue in Parkchester / Soundview logged 183 311 calls of 29 types between Nov 15 and Nov 28, 2026, and HPD issued 201 violations between Oct 30 and Nov 28, 96 of them class C.
+*place · Bronx · Parkchester / Soundview · rank 0.815 (signal 0.815) · coverage: none found*
+
+The 11 residential evictions between Sep 30 and Nov 28 match the count at 1579 Metropolitan Avenue exactly, which could mean the records are shared across a condominium lot, a possible data artifact to verify. Combined with neighboring buildings, the pattern supports a Parkchester-wide inquiry starting with the managing agent in HPD registration. (confidence: high)
+
+- 183 311 calls Nov 15–28, 2026 (29 types over 14 days)
+- 201 HPD violations issued Oct 30–Nov 28, 2026 (96 class C)
+- 129 HPD complaints Nov 15–28, 2026
+- 2 OATH/ECB violations Oct 30–Nov 28, 2026
+- 11 marshal evictions Sep 30–Nov 28, 2026 (11 residential)
+
+## 13. 10 Richman Plaza in Fordham / University Heights logged 81 311 calls and 64 HPD complaints between Nov 15 and Nov 28, 2026, and had nine residential marshal evictions between Sep 30 and Nov 28.
+*place · Bronx · Fordham / University Heights · rank 0.815 (signal 0.815) · coverage: none found*
+
+HPD issued 59 violations between Oct 30 and Nov 28, 19 of them class C. This is likely a large complex, so the counts per unit may be modest. Ask the owner listed in HPD registration about the eviction pace and conditions, and check with the council office for tenant organizing. (confidence: medium)
+
+- 81 311 calls Nov 15–28, 2026 (15 types over 12 days)
+- 59 HPD violations issued Oct 30–Nov 28, 2026 (19 class C)
+- 64 HPD complaints Nov 15–28, 2026
+- 1 DOB complaints Oct 30–Nov 28, 2026 (6M)
+- 9 marshal evictions Sep 30–Nov 28, 2026 (9 residential)
+
+## 14. 922 Bronx Park South in Belmont / East Tremont drew 20 311 calls between Nov 15 and Nov 28, 2026, 3.8 times its prior 12-week pace, with 19 HPD violations issued between Oct 30 and Nov 28, nine of them class C.
+*place · Bronx · Belmont / East Tremont · rank 0.804 (signal 0.804) · coverage: none found*
+
+The volume is small and the calls fell on eight days, which could reflect one tenant or a single heat outage. A quick check of the complaint types and a call to the owner via HPD registration would settle it. (confidence: low)
+
+- 311 calls 3.8x the building's pace over the prior 12 weeks
+- 20 311 calls Nov 15–28, 2026 (10 types over 8 days)
+- 19 HPD violations issued Oct 30–Nov 28, 2026 (9 class C)
+- 15 HPD complaints Nov 15–28, 2026
+- 1 DOB complaints Oct 30–Nov 28, 2026 (7R)
+- 1 marshal evictions Sep 30–Nov 28, 2026 (1 residential)
+
+## 15. 283 East 234 Street in Williamsbridge / Baychester drew six DOB complaints about work contrary to a stop-work order between Oct 30 and Nov 28, 2026, while its 311 calls between Nov 15 and Nov 28 ran 6.7 times the prior 12-week pace.
+*place · Bronx · Williamsbridge / Baychester · rank 0.796 (signal 0.796) · coverage: none found*
+
+Work continuing under a stop-work order is a specific, checkable claim, and HPD also issued 48 violations (18 class C) between Oct 30 and Nov 28. Pull DOB inspection records and permits, then call the owner listed in HPD registration. (confidence: medium)
+
+- 311 calls 6.7x the building's pace over the prior 12 weeks
+- 28 311 calls Nov 15–28, 2026 (8 types over 9 days)
+- 48 HPD violations issued Oct 30–Nov 28, 2026 (18 class C)
+- 22 HPD complaints Nov 15–28, 2026
+- 6 DOB complaints Oct 30–Nov 28, 2026 (Work contrary to stop work order)
+- 2 OATH/ECB violations Oct 30–Nov 28, 2026
+
+## 16. 1500 Grand Concourse in Highbridge / Concourse logged 28 311 calls between Nov 15 and Nov 28, 2026, and HPD issued 33 violations between Oct 30 and Nov 28, 16 of them class C.
+*place · Bronx · Highbridge / Concourse · rank 0.796 (signal 0.796) · coverage: none found*
+
+There was also a DOB complaint about an inadequate or missing sidewalk shed. With no baseline comparison, these may be routine levels for a large building. A records check with DOB and the owner via HPD registration would show whether anything is new. (confidence: low)
+
+- 28 311 calls Nov 15–28, 2026 (7 types over 10 days)
+- 33 HPD violations issued Oct 30–Nov 28, 2026 (16 class C)
+- 23 HPD complaints Nov 15–28, 2026
+- 1 DOB complaints Oct 30–Nov 28, 2026 (Sidewalk shed/supported scaffold/inadequate defective/none)
+- 2 OATH/ECB violations Oct 30–Nov 28, 2026
+- 1 marshal evictions Sep 30–Nov 28, 2026 (1 residential)
+
+## 17. 1475 Wythe Place in Highbridge / Concourse received a partial fire-damage vacate order on Nov 16, 2026, and HPD issued 40 violations between Oct 30 and Nov 28, 16 of them class C.
+*place · Bronx · Highbridge / Concourse · rank 0.796 (signal 0.796) · coverage: none found*
+
+The building had 18 311 calls over seven days between Nov 15 and Nov 28, possibly tied to the fire. Ask the owner listed in HPD registration about repairs and whether displaced tenants have been rehoused. (confidence: medium)
+
+- 18 311 calls Nov 15–28, 2026 (5 types over 7 days)
+- 40 HPD violations issued Oct 30–Nov 28, 2026 (16 class C)
+- 14 HPD complaints Nov 15–28, 2026
+- 1 DOB complaints Oct 30–Nov 28, 2026 (6S)
+- vacate order 2026-11-16 (Fire Damage, Partial, 1 units)
+
+## 18. 1510 Archer Road in Parkchester / Soundview logged 101 311 calls between Nov 15 and Nov 28, 2026, and HPD issued 81 violations between Oct 30 and Nov 28, 38 of them class C.
+*place · Bronx · Parkchester / Soundview · rank 0.792 (signal 0.792) · coverage: none found*
+
+Calls came on 13 of the 14 days, and there were five residential evictions between Sep 30 and Nov 28. This fits a wider pattern with 1579 and 1590 Metropolitan Avenue. Reporting should start with the Parkchester managing agent in HPD registration and the Bronx Community Board 9 district manager. (confidence: medium)
+
+- 101 311 calls Nov 15–28, 2026 (12 types over 13 days)
+- 81 HPD violations issued Oct 30–Nov 28, 2026 (38 class C)
+- 66 HPD complaints Nov 15–28, 2026
+- 1 OATH/ECB violations Oct 30–Nov 28, 2026
+- 5 marshal evictions Sep 30–Nov 28, 2026 (5 residential)
+
+## 19. 109-15 Merrick Boulevard in Jamaica / Hollis / St. Albans drew 33 311 calls and 32 HPD complaints between Nov 15 and Nov 28, 2026, and had four residential marshal evictions between Sep 30 and Nov 28.
+*place · Queens · Jamaica / Hollis / St. Albans · rank 0.792 (signal 0.792) · coverage: none found*
+
+HPD issued 37 violations between Oct 30 and Nov 28, 17 of them class C. The calls were clustered on seven days and no baseline is given, so this could be a single episode. A call to the owner via HPD registration is the first step. (confidence: low)
+
+- 33 311 calls Nov 15–28, 2026 (11 types over 7 days)
+- 37 HPD violations issued Oct 30–Nov 28, 2026 (17 class C)
+- 32 HPD complaints Nov 15–28, 2026
+- 1 OATH/ECB violations Oct 30–Nov 28, 2026
+- 4 marshal evictions Sep 30–Nov 28, 2026 (4 residential)
+
+## 20. 89-14 Parsons Boulevard in Jamaica / Hollis / St. Albans received a partial fire-damage vacate order on Nov 6, 2026, and logged 19 311 calls over five days between Nov 15 and Nov 28.
+*place · Queens · Jamaica / Hollis / St. Albans · rank 0.792 (signal 0.792) · coverage: none found*
+
+HPD issued 17 violations between Oct 30 and Nov 28, seven of them class C. The calls are few and clustered, so they likely relate to the fire aftermath and may come from one household. A brief check with the owner via HPD registration on repairs is warranted. (confidence: low)
+
+- 19 311 calls Nov 15–28, 2026 (5 types over 5 days)
+- 17 HPD violations issued Oct 30–Nov 28, 2026 (7 class C)
+- 18 HPD complaints Nov 15–28, 2026
+- vacate order 2026-11-06 (Fire Damage, Partial, 1 units)
+- 1 marshal evictions Sep 30–Nov 28, 2026 (1 residential)
+
+## 21. 266 Throop Avenue: 32 311 calls in two weeks; 15 class C violations; 7 DOB complaints
+*place · Brooklyn · Bedford-Stuyvesant · rank 0.788 (signal 0.788) · coverage: none found*
+
+- 311 calls 3.9x the building's pace over the prior 12 weeks
+- 32 311 calls Nov 15–28, 2026 (7 types over 10 days)
+- 27 HPD violations issued Oct 30–Nov 28, 2026 (15 class C)
+- 6 HPD complaints Nov 15–28, 2026
+- 7 DOB complaints Oct 30–Nov 28, 2026 (Building shaking/vibrating/structural stability affected)
+- 6 OATH/ECB violations Oct 30–Nov 28, 2026
+
+## 22. 454 East 160 Street: vacate order; 18 311 calls in two weeks; 9 class C violations
+*place · Bronx · Morrisania / Crotona · rank 0.788 (signal 0.788) · coverage: none found*
+
+- 311 calls 7.2x the building's pace over the prior 12 weeks
+- 18 311 calls Nov 15–28, 2026 (9 types over 5 days)
+- 15 HPD violations issued Oct 30–Nov 28, 2026 (9 class C)
+- 16 HPD complaints Nov 15–28, 2026
+- vacate order 2026-11-24 (Fire Damage, Partial, 5 units)
+
+## 23. 1240 Morrison Avenue: 17 311 calls in two weeks; 11 class C violations; 3 DOB complaints
+*place · Bronx · Parkchester / Soundview · rank 0.788 (signal 0.788) · coverage: none found*
+
+- 17 311 calls Nov 15–28, 2026 (4 types over 8 days)
+- 17 HPD violations issued Oct 30–Nov 28, 2026 (11 class C)
+- 9 HPD complaints Nov 15–28, 2026
+- 3 DOB complaints Oct 30–Nov 28, 2026 (Boiler – defective/inoperative/no permit)
+- 1 marshal evictions Sep 30–Nov 28, 2026 (1 residential)
+
+## 24. 1439 East Avenue: 210 311 calls in two weeks; 83 class C violations; 2 evictions
+*place · Bronx · Parkchester / Soundview · rank 0.781 (signal 0.781) · coverage: none found*
+
+- 210 311 calls Nov 15–28, 2026 (17 types over 14 days)
+- 157 HPD violations issued Oct 30–Nov 28, 2026 (83 class C)
+- 151 HPD complaints Nov 15–28, 2026
+- 2 OATH/ECB violations Oct 30–Nov 28, 2026
+- 2 marshal evictions Sep 30–Nov 28, 2026 (2 residential)
+
+## 25. 105 Willis Avenue: 26 311 calls in two weeks; 45 class C violations; 2 evictions
+*place · Bronx · Mott Haven / Melrose · rank 0.781 (signal 0.781) · coverage: none found*
+
+- 26 311 calls Nov 15–28, 2026 (12 types over 8 days)
+- 86 HPD violations issued Oct 30–Nov 28, 2026 (45 class C)
+- 14 HPD complaints Nov 15–28, 2026
+- 1 DOB complaints Oct 30–Nov 28, 2026 (6M)
+- 2 marshal evictions Sep 30–Nov 28, 2026 (2 residential)
+
+## 26. 146 Beach 59 Street: 22 311 calls in two weeks; 35 class C violations; 5 evictions
+*place · Queens · Far Rockaway / Rockaways · rank 0.777 (signal 0.777) · coverage: none found*
+
+- 22 311 calls Nov 15–28, 2026 (11 types over 11 days)
+- 103 HPD violations issued Oct 30–Nov 28, 2026 (35 class C)
+- 6 HPD complaints Nov 15–28, 2026
+- 2 OATH/ECB violations Oct 30–Nov 28, 2026
+- 5 marshal evictions Sep 30–Nov 28, 2026 (5 residential)
+
+## 27. 2265 Olinville Avenue: 168 311 calls in two weeks; 111 class C violations; 4 DOB complaints
+*place · Bronx · Morris Park / Pelham Parkway · rank 0.773 (signal 0.773) · coverage: none found*
 
 - 311 calls 3.4x the building's pace over the prior 12 weeks
-- 23 311 calls Nov 8–21, 2026 (6 types over 6 days)
-- 53 HPD violations issued Oct 23–Nov 21, 2026 (35 class C)
-- 22 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (Boiler – defective/inoperative/no permit)
-- 1 marshal evictions Sep 23–Nov 21, 2026 (1 residential)
+- 168 311 calls Nov 15–28, 2026 (11 types over 10 days)
+- 265 HPD violations issued Oct 30–Nov 28, 2026 (111 class C)
+- 178 HPD complaints Nov 15–28, 2026
+- 4 DOB complaints Oct 30–Nov 28, 2026 (Work contrary to stop work order)
+- 1 OATH/ECB violations Oct 30–Nov 28, 2026
 
-## 27. 1951 Park Avenue: 18 311 calls in two weeks; 7 class C violations; 3 evictions
-*place · Manhattan · East Harlem · rank 0.808 (signal 0.808) · coverage: none found*
-
-- 18 311 calls Nov 8–21, 2026 (1 types over 9 days)
-- 19 HPD violations issued Oct 23–Nov 21, 2026 (7 class C)
-- 18 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (6S)
-- 2 OATH/ECB violations Oct 23–Nov 21, 2026
-- 3 marshal evictions Sep 23–Nov 21, 2026 (3 residential)
-
-## 28. 2818 Bronx Park East: 37 311 calls in two weeks; 32 class C violations; 2 evictions
-*place · Bronx · Morris Park / Pelham Parkway · rank 0.804 (signal 0.804) · coverage: none found*
-
-- 37 311 calls Nov 8–21, 2026 (10 types over 11 days)
-- 74 HPD violations issued Oct 23–Nov 21, 2026 (32 class C)
-- 26 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (Building shaking/vibrating/structural stability affected)
-- 1 OATH/ECB violations Oct 23–Nov 21, 2026
-- 2 marshal evictions Sep 23–Nov 21, 2026 (2 residential)
-
-## 29. 89-14 Parsons Boulevard: vacate order; 23 311 calls in two weeks; 7 class C violations
-*place · Queens · Jamaica / Hollis / St. Albans · rank 0.8 (signal 0.8) · coverage: none found*
-
-- 23 311 calls Nov 8–21, 2026 (5 types over 5 days)
-- 17 HPD violations issued Oct 23–Nov 21, 2026 (7 class C)
-- 22 HPD complaints Nov 8–21, 2026
-- vacate order 2026-11-06 (Fire Damage, Partial, 1 units)
-- 1 marshal evictions Sep 23–Nov 21, 2026 (1 residential)
-
-## 30. 2040 Bruckner Boulevard: 20 311 calls in two weeks; 7 class C violations; 3 evictions
-*place · Bronx · Parkchester / Soundview · rank 0.8 (signal 0.8) · coverage: none found*
-
-- 311 calls 3.2x the building's pace over the prior 12 weeks
-- 20 311 calls Nov 8–21, 2026 (8 types over 9 days)
-- 9 HPD violations issued Oct 23–Nov 21, 2026 (7 class C)
-- 16 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (6M)
-- 3 marshal evictions Sep 23–Nov 21, 2026 (3 residential)
-
-## 31. 2588 7 Avenue: 66 311 calls in two weeks; 13 class C violations; 2 DOB complaints
-*place · Manhattan · Central Harlem · rank 0.796 (signal 0.796) · coverage: none found*
-
-- 66 311 calls Nov 8–21, 2026 (15 types over 14 days)
-- 28 HPD violations issued Oct 23–Nov 21, 2026 (13 class C)
-- 57 HPD complaints Nov 8–21, 2026
-- 2 DOB complaints Oct 23–Nov 21, 2026 (7J)
-- 1 marshal evictions Sep 23–Nov 21, 2026 (1 residential)
-
-## 32. 266 Throop Avenue: 38 311 calls in two weeks; 13 class C violations; 4 DOB complaints
-*place · Brooklyn · Bedford-Stuyvesant · rank 0.796 (signal 0.796) · coverage: none found*
-
-- 311 calls 8.8x the building's pace over the prior 12 weeks
-- 38 311 calls Nov 8–21, 2026 (6 types over 11 days)
-- 25 HPD violations issued Oct 23–Nov 21, 2026 (13 class C)
-- 15 HPD complaints Nov 8–21, 2026
-- 4 DOB complaints Oct 23–Nov 21, 2026 (Building shaking/vibrating/structural stability affected)
-- 2 OATH/ECB violations Oct 23–Nov 21, 2026
-
-## 33. 595 East 170 Street: 38 311 calls in two weeks; 29 class C violations; 3 DOB complaints
-*place · Bronx · Morrisania / Crotona · rank 0.796 (signal 0.796) · coverage: none found*
-
-- 311 calls 3.2x the building's pace over the prior 12 weeks
-- 38 311 calls Nov 8–21, 2026 (9 types over 11 days)
-- 62 HPD violations issued Oct 23–Nov 21, 2026 (29 class C)
-- 31 HPD complaints Nov 8–21, 2026
-- 3 DOB complaints Oct 23–Nov 21, 2026 (Illegal conversion)
-- 2 OATH/ECB violations Oct 23–Nov 21, 2026
-
-## 34. 2505 Bedford Avenue: 19 311 calls in two weeks; 36 class C violations; 2 evictions
-*place · Brooklyn · East Flatbush · rank 0.792 (signal 0.792) · coverage: none found*
-
-- 19 311 calls Nov 8–21, 2026 (11 types over 7 days)
-- 70 HPD violations issued Oct 23–Nov 21, 2026 (36 class C)
-- 16 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (Egress – locked/blocked/improper/no secondary means)
-- 1 OATH/ECB violations Oct 23–Nov 21, 2026
-- 2 marshal evictions Sep 23–Nov 21, 2026 (2 residential)
-
-## 35. 185 St Marks Place: 28 311 calls in two weeks; 12 class C violations; 2 evictions
-*place · Staten Island · St. George / Stapleton · rank 0.781 (signal 0.781) · coverage: none found*
-
-- 28 311 calls Nov 8–21, 2026 (13 types over 7 days)
-- 61 HPD violations issued Oct 23–Nov 21, 2026 (12 class C)
-- 21 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (Boiler – defective/inoperative/no permit)
-- 4 marshal evictions Sep 23–Nov 21, 2026 (2 residential)
-
-## 36. 1267 Sheridan Avenue: vacate order; 14 311 calls in two weeks; 11 class C violations
-*place · Bronx · Highbridge / Concourse · rank 0.781 (signal 0.781) · coverage: none found*
-
-- 14 311 calls Nov 8–21, 2026 (9 types over 3 days)
-- 54 HPD violations issued Oct 23–Nov 21, 2026 (11 class C)
-- 21 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (6Y)
-- 1 OATH/ECB violations Oct 23–Nov 21, 2026
-- vacate order 2026-10-29 (Fire Damage, Partial, 1 units)
-
-## 37. 530 East 169 Street: 110 311 calls in two weeks; 66 class C violations; 4 DOB complaints
+## 28. 530 East 169 Street: 127 311 calls in two weeks; 67 class C violations; 4 DOB complaints
 *place · Bronx · Morrisania / Crotona · rank 0.773 (signal 0.773) · coverage: none found*
 
+- 311 calls 4.5x the building's pace over the prior 12 weeks
+- 127 311 calls Nov 15–28, 2026 (12 types over 13 days)
+- 137 HPD violations issued Oct 30–Nov 28, 2026 (67 class C)
+- 120 HPD complaints Nov 15–28, 2026
+- 4 DOB complaints Oct 30–Nov 28, 2026 (Boiler – defective/inoperative/no permit)
+- 1 OATH/ECB violations Oct 30–Nov 28, 2026
+
+## 29. 700 Esplanade Gdns Plaza: 43 311 calls in two weeks; 17 class C violations; 4 evictions
+*place · Manhattan · Central Harlem · rank 0.769 (signal 0.769) · coverage: none found*
+
+- 43 311 calls Nov 15–28, 2026 (15 types over 11 days)
+- 39 HPD violations issued Oct 30–Nov 28, 2026 (17 class C)
+- 37 HPD complaints Nov 15–28, 2026
+- 4 marshal evictions Sep 30–Nov 28, 2026 (4 residential)
+
+## 30. 358 West 51 Street: 30 311 calls in two weeks; 7 class C violations; 3 DOB complaints
+*place · Manhattan · Chelsea / Hell's Kitchen · rank 0.769 (signal 0.769) · coverage: none found*
+
+- 30 311 calls Nov 15–28, 2026 (3 types over 8 days)
+- 9 HPD violations issued Oct 30–Nov 28, 2026 (7 class C)
+- 29 HPD complaints Nov 15–28, 2026
+- 3 DOB complaints Oct 30–Nov 28, 2026 (After hours work – illegal)
+- 1 marshal evictions Sep 30–Nov 28, 2026 (1 residential)
+
+## 31. 185 St Marks Place: 47 311 calls in two weeks; 7 class C violations; 2 evictions
+*place · Staten Island · St. George / Stapleton · rank 0.765 (signal 0.765) · coverage: none found*
+
 - 311 calls 4.2x the building's pace over the prior 12 weeks
-- 110 311 calls Nov 8–21, 2026 (12 types over 10 days)
-- 147 HPD violations issued Oct 23–Nov 21, 2026 (66 class C)
-- 108 HPD complaints Nov 8–21, 2026
-- 4 DOB complaints Oct 23–Nov 21, 2026 (6M)
-- 1 OATH/ECB violations Oct 23–Nov 21, 2026
+- 47 311 calls Nov 15–28, 2026 (14 types over 6 days)
+- 27 HPD violations issued Oct 30–Nov 28, 2026 (7 class C)
+- 41 HPD complaints Nov 15–28, 2026
+- 4 marshal evictions Sep 30–Nov 28, 2026 (2 residential)
 
-## 38. 303 East 158 Street: 33 311 calls in two weeks; 36 class C violations
-*place · Bronx · Mott Haven / Melrose · rank 0.773 (signal 0.773) · coverage: none found*
+## 32. 2 West 120 Street: 31 311 calls in two weeks; 3 class C violations; 2 DOB complaints
+*place · Manhattan · Central Harlem · rank 0.765 (signal 0.765) · coverage: none found*
 
-- 33 311 calls Nov 8–21, 2026 (11 types over 9 days)
-- 83 HPD violations issued Oct 23–Nov 21, 2026 (36 class C)
-- 32 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (6S)
-- 1 OATH/ECB violations Oct 23–Nov 21, 2026
-- 1 marshal evictions Sep 23–Nov 21, 2026 (1 residential)
+- 31 311 calls Nov 15–28, 2026 (10 types over 8 days)
+- 38 HPD violations issued Oct 30–Nov 28, 2026 (3 class C)
+- 28 HPD complaints Nov 15–28, 2026
+- 2 DOB complaints Oct 30–Nov 28, 2026 (Sidewalk shed/supported scaffold/inadequate defective/none)
+- 2 OATH/ECB violations Oct 30–Nov 28, 2026
+- 1 marshal evictions Sep 30–Nov 28, 2026 (1 residential)
 
-## 39. 922 Bronx Park South: 15 311 calls in two weeks; 9 class C violations
-*place · Bronx · Belmont / East Tremont · rank 0.769 (signal 0.769) · coverage: none found*
+## 33. 1710 Popham Avenue: 19 311 calls in two weeks; 9 class C violations; 3 DOB complaints
+*place · Bronx · Fordham / University Heights · rank 0.765 (signal 0.765) · coverage: none found*
 
-- 311 calls 3.5x the building's pace over the prior 12 weeks
-- 15 311 calls Nov 8–21, 2026 (5 types over 7 days)
-- 19 HPD violations issued Oct 23–Nov 21, 2026 (9 class C)
-- 9 HPD complaints Nov 8–21, 2026
-- 1 DOB complaints Oct 23–Nov 21, 2026 (7R)
-- 1 OATH/ECB violations Oct 23–Nov 21, 2026
-- 1 marshal evictions Sep 23–Nov 21, 2026 (1 residential)
+- 311 calls 3.2x the building's pace over the prior 12 weeks
+- 19 311 calls Nov 15–28, 2026 (7 types over 4 days)
+- 26 HPD violations issued Oct 30–Nov 28, 2026 (9 class C)
+- 18 HPD complaints Nov 15–28, 2026
+- 3 DOB complaints Oct 30–Nov 28, 2026 (After hours work – illegal)
+- 1 OATH/ECB violations Oct 30–Nov 28, 2026
 
-## 40. 480 Concord Avenue: 13 311 calls in two weeks; 7 class C violations; 2 DOB complaints
-*place · Bronx · Mott Haven / Melrose · rank 0.762 (signal 0.762) · coverage: none found*
+## 34. 984 Greene Avenue: 33 311 calls in two weeks; 4 class C violations; 2 evictions
+*place · Brooklyn · Bedford-Stuyvesant · rank 0.762 (signal 0.762) · coverage: none found*
 
-- 311 calls 4.3x the building's pace over the prior 12 weeks
-- 13 311 calls Nov 8–21, 2026 (6 types over 7 days)
-- 20 HPD violations issued Oct 23–Nov 21, 2026 (7 class C)
-- 12 HPD complaints Nov 8–21, 2026
-- 2 DOB complaints Oct 23–Nov 21, 2026 (6S)
-- 1 marshal evictions Sep 23–Nov 21, 2026 (1 residential)
+- 33 311 calls Nov 15–28, 2026 (15 types over 10 days)
+- 9 HPD violations issued Oct 30–Nov 28, 2026 (4 class C)
+- 11 HPD complaints Nov 15–28, 2026
+- 5 DOB complaints Oct 30–Nov 28, 2026 (Egress – locked/blocked/improper/no secondary means)
+- 2 marshal evictions Sep 30–Nov 28, 2026 (2 residential)
+
+## 35. 950 Jennings Street: 21 311 calls in two weeks; 9 class C violations
+*place · Bronx · Morrisania / Crotona · rank 0.762 (signal 0.762) · coverage: none found*
+
+- 21 311 calls Nov 15–28, 2026 (8 types over 4 days)
+- 17 HPD violations issued Oct 30–Nov 28, 2026 (9 class C)
+- 20 HPD complaints Nov 15–28, 2026
+- 1 DOB complaints Oct 30–Nov 28, 2026 (Electrical wiring – defective/exposed, in progress)
+- 1 OATH/ECB violations Oct 30–Nov 28, 2026
+- 1 marshal evictions Sep 30–Nov 28, 2026 (1 residential)
+
+## 36. 1191 Anderson Avenue: 19 311 calls in two weeks; 9 class C violations
+*place · Bronx · Highbridge / Concourse · rank 0.754 (signal 0.754) · coverage: none found*
+
+- 311 calls 4.4x the building's pace over the prior 12 weeks
+- 19 311 calls Nov 15–28, 2026 (5 types over 5 days)
+- 20 HPD violations issued Oct 30–Nov 28, 2026 (9 class C)
+- 18 HPD complaints Nov 15–28, 2026
+- 1 marshal evictions Sep 30–Nov 28, 2026 (1 residential)
+
+## 37. 2120 Crotona Avenue: 39 311 calls in two weeks; 9 class C violations; 4 DOB complaints
+*place · Bronx · Belmont / East Tremont · rank 0.75 (signal 0.75) · coverage: none found*
+
+- 311 calls 3.1x the building's pace over the prior 12 weeks
+- 39 311 calls Nov 15–28, 2026 (15 types over 7 days)
+- 21 HPD violations issued Oct 30–Nov 28, 2026 (9 class C)
+- 28 HPD complaints Nov 15–28, 2026
+- 4 DOB complaints Oct 30–Nov 28, 2026 (Zoning – non-conforming)
+
+## 38. 3764 Bronx Boulevard: 22 311 calls in two weeks; 4 evictions; 2 DOB complaints
+*place · Bronx · Williamsbridge / Baychester · rank 0.75 (signal 0.75) · coverage: none found*
+
+- 311 calls 3.9x the building's pace over the prior 12 weeks
+- 22 311 calls Nov 15–28, 2026 (10 types over 5 days)
+- 18 HPD complaints Nov 15–28, 2026
+- 2 DOB complaints Oct 30–Nov 28, 2026 (6S)
+- 1 OATH/ECB violations Oct 30–Nov 28, 2026
+- 4 marshal evictions Sep 30–Nov 28, 2026 (4 residential)
+
+## 39. 2505 Bedford Avenue: 14 311 calls in two weeks; 36 class C violations; 2 evictions
+*place · Brooklyn · East Flatbush · rank 0.746 (signal 0.746) · coverage: none found*
+
+- 14 311 calls Nov 15–28, 2026 (9 types over 5 days)
+- 73 HPD violations issued Oct 30–Nov 28, 2026 (36 class C)
+- 12 HPD complaints Nov 15–28, 2026
+- 1 DOB complaints Oct 30–Nov 28, 2026 (Egress – locked/blocked/improper/no secondary means)
+- 1 OATH/ECB violations Oct 30–Nov 28, 2026
+- 2 marshal evictions Sep 30–Nov 28, 2026 (2 residential)
+
+## 40. 2541 Adam C Powell Boulevard: 36 311 calls in two weeks; 7 class C violations; 13 evictions
+*place · Manhattan · Central Harlem · rank 0.742 (signal 0.742) · coverage: none found*
+
+- 36 311 calls Nov 15–28, 2026 (14 types over 11 days)
+- 27 HPD violations issued Oct 30–Nov 28, 2026 (7 class C)
+- 23 HPD complaints Nov 15–28, 2026
+- 13 marshal evictions Sep 30–Nov 28, 2026 (13 residential)
